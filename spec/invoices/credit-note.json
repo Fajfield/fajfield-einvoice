@@ -1,0 +1,66 @@
+{
+  "number": "CN-2026-0031",
+  "uuid": "1c2d3e4f-5a6b-4c7d-8e9f-0a1b2c3d4e5f",
+  "issueDate": "2026-11-30",
+  "seller": {
+    "name": "Harbour Foods Trading LLC",
+    "trn": "100234567800003",
+    "tin": "1002345678",
+    "legalId": {
+      "type": "TL",
+      "id": "CN-1234567",
+      "authority": "Dubai Department of Economy and Tourism"
+    },
+    "address": {
+      "street": "Warehouse 14, Al Quoz Industrial 3",
+      "city": "Dubai",
+      "emirate": "DXB",
+      "country": "AE"
+    },
+    "contact": {
+      "name": "Accounts",
+      "phone": "+971 4 000 0000",
+      "email": "accounts@harbourfoods.example"
+    }
+  },
+  "buyer": {
+    "name": "Fresh Mart Supermarket LLC",
+    "trn": "100987654300003",
+    "tin": "1009876543",
+    "legalId": {
+      "type": "TL",
+      "id": "CN-7654321",
+      "authority": "Abu Dhabi Department of Economic Development"
+    },
+    "address": {
+      "street": "Shop 3, Al Wahda Mall",
+      "city": "Abu Dhabi",
+      "emirate": "AUH",
+      "country": "AE"
+    }
+  },
+  "payment": {
+    "means": "30",
+    "accountId": "AE070331234567890123456",
+    "accountName": "Harbour Foods Trading LLC",
+    "terms": "Payment within 14 days"
+  },
+  "lines": [
+    {
+      "name": "Basmati rice 5 kg (returned)",
+      "quantity": 4,
+      "price": 18.5,
+      "vat": {
+        "category": "S"
+      },
+      "itemType": "G",
+      "hsCode": "100630"
+    }
+  ],
+  "kind": "credit-note",
+  "creditNote": {
+    "reason": "DL8.61.1.D",
+    "invoiceNumber": "INV-2026-0452",
+    "invoiceDate": "2026-11-30"
+  }
+}

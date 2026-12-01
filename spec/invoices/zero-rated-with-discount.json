@@ -1,0 +1,81 @@
+{
+  "number": "INV-2026-0460",
+  "uuid": "2a3b4c5d-6e7f-4a8b-9c0d-1e2f3a4b5c6d",
+  "issueDate": "2026-11-30",
+  "dueDate": "2026-12-14",
+  "seller": {
+    "name": "Harbour Foods Trading LLC",
+    "trn": "100234567800003",
+    "tin": "1002345678",
+    "legalId": {
+      "type": "TL",
+      "id": "CN-1234567",
+      "authority": "Dubai Department of Economy and Tourism"
+    },
+    "address": {
+      "street": "Warehouse 14, Al Quoz Industrial 3",
+      "city": "Dubai",
+      "emirate": "DXB",
+      "country": "AE"
+    },
+    "contact": {
+      "name": "Accounts",
+      "phone": "+971 4 000 0000",
+      "email": "accounts@harbourfoods.example"
+    }
+  },
+  "buyer": {
+    "name": "Fresh Mart Supermarket LLC",
+    "trn": "100987654300003",
+    "tin": "1009876543",
+    "legalId": {
+      "type": "TL",
+      "id": "CN-7654321",
+      "authority": "Abu Dhabi Department of Economic Development"
+    },
+    "address": {
+      "street": "Shop 3, Al Wahda Mall",
+      "city": "Abu Dhabi",
+      "emirate": "AUH",
+      "country": "AE"
+    }
+  },
+  "payment": {
+    "means": "30",
+    "accountId": "AE070331234567890123456",
+    "accountName": "Harbour Foods Trading LLC",
+    "terms": "Payment within 14 days"
+  },
+  "lines": [
+    {
+      "name": "Medical supplies",
+      "quantity": 10,
+      "price": 120,
+      "vat": {
+        "category": "Z"
+      },
+      "itemType": "G",
+      "hsCode": "300490"
+    },
+    {
+      "name": "Packaging",
+      "quantity": 10,
+      "price": 3,
+      "vat": {
+        "category": "S"
+      },
+      "itemType": "G",
+      "hsCode": "481910"
+    }
+  ],
+  "allowances": [
+    {
+      "amount": 20,
+      "reason": "Loyalty discount",
+      "reasonCode": "95",
+      "vat": {
+        "category": "Z"
+      }
+    }
+  ]
+}

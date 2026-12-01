@@ -1,0 +1,21 @@
+# Publishes js/ to npm when you push a tag like js-v0.1.0.
+# Uses npm trusted publishing: on npmjs.com, open the package settings → Trusted publisher → GitHub Actions,
+# repository Fajfield/fajfield-einvoice, workflow publish-js.yml. (First publish of a new package: do it once
+# from your PC, then switch to this.)
+name: Publish JavaScript SDK
+on:
+  push:
+    tags: ['js-v*']
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: js } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, registry-url: 'https://registry.npmjs.org' }
+      - run: npm install -g npm@latest && npm install && npm test
+      - run: npm publish --access public --provenance

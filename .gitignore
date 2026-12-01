@@ -1,0 +1,14 @@
+*.tgz
+__pycache__/
+dart/.dart_tool/
+dart/pubspec.lock
+dist/
+dotnet/**/bin/
+dotnet/**/obj/
+dotnet/out/
+node_modules/
+python/**/__pycache__/
+python/dist/
+spec/out/
+tools/.phive/
+tools/rules/

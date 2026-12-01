@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- netstandard2.0 covers .NET Framework 4.6.1+ (classic ERPs); net8.0 for current .NET. No package dependencies. -->
+    <TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <RootNamespace>Fajfield.EInvoice</RootNamespace>
+    <PackageId>Fajfield.EInvoice</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Fajfield</Authors>
+    <Company>Fajfield</Company>
+    <Description>Build, check and read UAE e-invoices (Peppol PINT AE, UBL 2.1) from .NET. Plain-language errors citing the official rules, all VAT maths, logging with trace ids, and a masked debug report. Tested against the official PINT AE rules. Works on .NET Framework 4.6.1+ and .NET 6/8+. No dependencies.</Description>
+    <PackageTags>e-invoicing;einvoice;uae;peppol;pint-ae;ubl;vat;fta;erp</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://fajfield.com/e-invoicing/</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/fajfield/fajfield-einvoice</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591;CS1573</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>

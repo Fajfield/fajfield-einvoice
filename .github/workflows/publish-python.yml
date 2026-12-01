@@ -1,0 +1,24 @@
+# Publishes python/ to PyPI when you push a tag like py-v0.1.0. Uses PyPI trusted publishing (no token stored).
+# One-time setup on pypi.org: Your projects → Publishing → Add a pending publisher → GitHub:
+#   owner Fajfield · repository fajfield-einvoice · workflow publish-python.yml · environment pypi
+name: Publish Python SDK
+on:
+  push:
+    tags: ['py-v*']
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: pypi
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - working-directory: python
+        run: |
+          PYTHONPATH=src python -m unittest discover -s tests
+          pip install build && python -m build
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with: { packages-dir: python/dist }

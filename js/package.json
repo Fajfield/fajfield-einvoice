@@ -1,0 +1,25 @@
+{
+  "name": "@fajfield/einvoice",
+  "version": "0.1.0",
+  "description": "Build, check and read UAE e-invoices (Peppol PINT AE) from any JavaScript app. Plain JSON in, valid PINT AE XML out, with plain-language errors, logging and debugging helpers. No dependencies.",
+  "keywords": ["e-invoicing", "einvoice", "uae", "peppol", "pint", "pint-ae", "ubl", "fta", "vat", "invoice", "xml"],
+  "homepage": "https://fajfield.com/developers/e-invoicing/",
+  "repository": { "type": "git", "url": "git+https://github.com/Fajfield/fajfield-einvoice.git", "directory": "js" },
+  "bugs": { "url": "https://github.com/Fajfield/fajfield-einvoice/issues" },
+  "license": "MIT",
+  "author": "Fajfield (https://fajfield.com)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE", "CHANGELOG.md"],
+  "sideEffects": false,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --format=esm --platform=neutral --target=es2020 --outfile=dist/index.js && tsc --emitDeclarationOnly",
+    "test": "npm run build && node --test test/sdk.test.js",
+    "test:official": "npm run build && node test/write-fixtures.js && node test/roundtrip-samples.js && python3 ../tools/validate_pint.py ../spec/out/*.xml ../spec/out/samples/*.xml",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": { "esbuild": "^0.24.0", "typescript": "^5.6.0" }
+}

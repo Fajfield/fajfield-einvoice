@@ -1,0 +1,961 @@
+{
+ "badTrn": {
+  "number": "INV-2026-0452",
+  "uuid": "8f6a2c1e-4b7d-4e2a-9c11-2f1d3e4a5b60",
+  "issueDate": "2026-11-30",
+  "dueDate": "2026-12-14",
+  "seller": {
+   "name": "Harbour Foods Trading LLC",
+   "trn": "100234567800003",
+   "tin": "1002345678",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-1234567",
+    "authority": "Dubai Department of Economy and Tourism"
+   },
+   "address": {
+    "street": "Warehouse 14, Al Quoz Industrial 3",
+    "city": "Dubai",
+    "emirate": "DXB",
+    "country": "AE"
+   },
+   "contact": {
+    "name": "Accounts",
+    "phone": "+971 4 000 0000",
+    "email": "accounts@harbourfoods.example"
+   }
+  },
+  "buyer": {
+   "name": "Fresh Mart Supermarket LLC",
+   "trn": "123",
+   "tin": "1009876543",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-7654321",
+    "authority": "Abu Dhabi Department of Economic Development"
+   },
+   "address": {
+    "street": "Shop 3, Al Wahda Mall",
+    "city": "Abu Dhabi",
+    "emirate": "AUH",
+    "country": "AE"
+   }
+  },
+  "payment": {
+   "means": "30",
+   "accountId": "AE070331234567890123456",
+   "accountName": "Harbour Foods Trading LLC",
+   "terms": "Payment within 14 days"
+  },
+  "lines": [
+   {
+    "name": "Basmati rice 5 kg",
+    "quantity": 40,
+    "unit": "H87",
+    "price": 18.5,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "G",
+    "hsCode": "100630"
+   },
+   {
+    "name": "Olive oil 500 ml",
+    "quantity": 24,
+    "price": 7.9,
+    "grossPrice": 8.5,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "G",
+    "hsCode": "150910"
+   },
+   {
+    "name": "Delivery service",
+    "quantity": 1,
+    "price": 75,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "S",
+    "serviceCode": "996511"
+   }
+  ]
+ },
+ "badEmirate": {
+  "number": "INV-2026-0452",
+  "uuid": "8f6a2c1e-4b7d-4e2a-9c11-2f1d3e4a5b60",
+  "issueDate": "2026-11-30",
+  "dueDate": "2026-12-14",
+  "seller": {
+   "name": "Harbour Foods Trading LLC",
+   "trn": "100234567800003",
+   "tin": "1002345678",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-1234567",
+    "authority": "Dubai Department of Economy and Tourism"
+   },
+   "address": {
+    "street": "Warehouse 14, Al Quoz Industrial 3",
+    "city": "Dubai",
+    "emirate": "XX",
+    "country": "AE"
+   },
+   "contact": {
+    "name": "Accounts",
+    "phone": "+971 4 000 0000",
+    "email": "accounts@harbourfoods.example"
+   }
+  },
+  "buyer": {
+   "name": "Fresh Mart Supermarket LLC",
+   "trn": "100987654300003",
+   "tin": "1009876543",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-7654321",
+    "authority": "Abu Dhabi Department of Economic Development"
+   },
+   "address": {
+    "street": "Shop 3, Al Wahda Mall",
+    "city": "Abu Dhabi",
+    "emirate": "AUH",
+    "country": "AE"
+   }
+  },
+  "payment": {
+   "means": "30",
+   "accountId": "AE070331234567890123456",
+   "accountName": "Harbour Foods Trading LLC",
+   "terms": "Payment within 14 days"
+  },
+  "lines": [
+   {
+    "name": "Basmati rice 5 kg",
+    "quantity": 40,
+    "unit": "H87",
+    "price": 18.5,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "G",
+    "hsCode": "100630"
+   },
+   {
+    "name": "Olive oil 500 ml",
+    "quantity": 24,
+    "price": 7.9,
+    "grossPrice": 8.5,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "G",
+    "hsCode": "150910"
+   },
+   {
+    "name": "Delivery service",
+    "quantity": 1,
+    "price": 75,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "S",
+    "serviceCode": "996511"
+   }
+  ]
+ },
+ "noLines": {
+  "number": "INV-2026-0452",
+  "uuid": "8f6a2c1e-4b7d-4e2a-9c11-2f1d3e4a5b60",
+  "issueDate": "2026-11-30",
+  "dueDate": "2026-12-14",
+  "seller": {
+   "name": "Harbour Foods Trading LLC",
+   "trn": "100234567800003",
+   "tin": "1002345678",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-1234567",
+    "authority": "Dubai Department of Economy and Tourism"
+   },
+   "address": {
+    "street": "Warehouse 14, Al Quoz Industrial 3",
+    "city": "Dubai",
+    "emirate": "DXB",
+    "country": "AE"
+   },
+   "contact": {
+    "name": "Accounts",
+    "phone": "+971 4 000 0000",
+    "email": "accounts@harbourfoods.example"
+   }
+  },
+  "buyer": {
+   "name": "Fresh Mart Supermarket LLC",
+   "trn": "100987654300003",
+   "tin": "1009876543",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-7654321",
+    "authority": "Abu Dhabi Department of Economic Development"
+   },
+   "address": {
+    "street": "Shop 3, Al Wahda Mall",
+    "city": "Abu Dhabi",
+    "emirate": "AUH",
+    "country": "AE"
+   }
+  },
+  "payment": {
+   "means": "30",
+   "accountId": "AE070331234567890123456",
+   "accountName": "Harbour Foods Trading LLC",
+   "terms": "Payment within 14 days"
+  },
+  "lines": []
+ },
+ "exemptNoCode": {
+  "number": "INV-2026-0452",
+  "uuid": "8f6a2c1e-4b7d-4e2a-9c11-2f1d3e4a5b60",
+  "issueDate": "2026-11-30",
+  "dueDate": "2026-12-14",
+  "seller": {
+   "name": "Harbour Foods Trading LLC",
+   "trn": "100234567800003",
+   "tin": "1002345678",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-1234567",
+    "authority": "Dubai Department of Economy and Tourism"
+   },
+   "address": {
+    "street": "Warehouse 14, Al Quoz Industrial 3",
+    "city": "Dubai",
+    "emirate": "DXB",
+    "country": "AE"
+   },
+   "contact": {
+    "name": "Accounts",
+    "phone": "+971 4 000 0000",
+    "email": "accounts@harbourfoods.example"
+   }
+  },
+  "buyer": {
+   "name": "Fresh Mart Supermarket LLC",
+   "trn": "100987654300003",
+   "tin": "1009876543",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-7654321",
+    "authority": "Abu Dhabi Department of Economic Development"
+   },
+   "address": {
+    "street": "Shop 3, Al Wahda Mall",
+    "city": "Abu Dhabi",
+    "emirate": "AUH",
+    "country": "AE"
+   }
+  },
+  "payment": {
+   "means": "30",
+   "accountId": "AE070331234567890123456",
+   "accountName": "Harbour Foods Trading LLC",
+   "terms": "Payment within 14 days"
+  },
+  "lines": [
+   {
+    "name": "Basmati rice 5 kg",
+    "quantity": 40,
+    "unit": "H87",
+    "price": 18.5,
+    "vat": {
+     "category": "E"
+    },
+    "itemType": "G",
+    "hsCode": "100630"
+   },
+   {
+    "name": "Olive oil 500 ml",
+    "quantity": 24,
+    "price": 7.9,
+    "grossPrice": 8.5,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "G",
+    "hsCode": "150910"
+   },
+   {
+    "name": "Delivery service",
+    "quantity": 1,
+    "price": 75,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "S",
+    "serviceCode": "996511"
+   }
+  ]
+ },
+ "usdNoRate": {
+  "number": "INV-2026-0452",
+  "uuid": "8f6a2c1e-4b7d-4e2a-9c11-2f1d3e4a5b60",
+  "issueDate": "2026-11-30",
+  "dueDate": "2026-12-14",
+  "seller": {
+   "name": "Harbour Foods Trading LLC",
+   "trn": "100234567800003",
+   "tin": "1002345678",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-1234567",
+    "authority": "Dubai Department of Economy and Tourism"
+   },
+   "address": {
+    "street": "Warehouse 14, Al Quoz Industrial 3",
+    "city": "Dubai",
+    "emirate": "DXB",
+    "country": "AE"
+   },
+   "contact": {
+    "name": "Accounts",
+    "phone": "+971 4 000 0000",
+    "email": "accounts@harbourfoods.example"
+   }
+  },
+  "buyer": {
+   "name": "Fresh Mart Supermarket LLC",
+   "trn": "100987654300003",
+   "tin": "1009876543",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-7654321",
+    "authority": "Abu Dhabi Department of Economic Development"
+   },
+   "address": {
+    "street": "Shop 3, Al Wahda Mall",
+    "city": "Abu Dhabi",
+    "emirate": "AUH",
+    "country": "AE"
+   }
+  },
+  "payment": {
+   "means": "30",
+   "accountId": "AE070331234567890123456",
+   "accountName": "Harbour Foods Trading LLC",
+   "terms": "Payment within 14 days"
+  },
+  "lines": [
+   {
+    "name": "Basmati rice 5 kg",
+    "quantity": 40,
+    "unit": "H87",
+    "price": 18.5,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "G",
+    "hsCode": "100630"
+   },
+   {
+    "name": "Olive oil 500 ml",
+    "quantity": 24,
+    "price": 7.9,
+    "grossPrice": 8.5,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "G",
+    "hsCode": "150910"
+   },
+   {
+    "name": "Delivery service",
+    "quantity": 1,
+    "price": 75,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "S",
+    "serviceCode": "996511"
+   }
+  ],
+  "currency": "USD"
+ },
+ "stdRate10": {
+  "number": "INV-2026-0452",
+  "uuid": "8f6a2c1e-4b7d-4e2a-9c11-2f1d3e4a5b60",
+  "issueDate": "2026-11-30",
+  "dueDate": "2026-12-14",
+  "seller": {
+   "name": "Harbour Foods Trading LLC",
+   "trn": "100234567800003",
+   "tin": "1002345678",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-1234567",
+    "authority": "Dubai Department of Economy and Tourism"
+   },
+   "address": {
+    "street": "Warehouse 14, Al Quoz Industrial 3",
+    "city": "Dubai",
+    "emirate": "DXB",
+    "country": "AE"
+   },
+   "contact": {
+    "name": "Accounts",
+    "phone": "+971 4 000 0000",
+    "email": "accounts@harbourfoods.example"
+   }
+  },
+  "buyer": {
+   "name": "Fresh Mart Supermarket LLC",
+   "trn": "100987654300003",
+   "tin": "1009876543",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-7654321",
+    "authority": "Abu Dhabi Department of Economic Development"
+   },
+   "address": {
+    "street": "Shop 3, Al Wahda Mall",
+    "city": "Abu Dhabi",
+    "emirate": "AUH",
+    "country": "AE"
+   }
+  },
+  "payment": {
+   "means": "30",
+   "accountId": "AE070331234567890123456",
+   "accountName": "Harbour Foods Trading LLC",
+   "terms": "Payment within 14 days"
+  },
+  "lines": [
+   {
+    "name": "Basmati rice 5 kg",
+    "quantity": 40,
+    "unit": "H87",
+    "price": 18.5,
+    "vat": {
+     "category": "S",
+     "rate": 10
+    },
+    "itemType": "G",
+    "hsCode": "100630"
+   },
+   {
+    "name": "Olive oil 500 ml",
+    "quantity": 24,
+    "price": 7.9,
+    "grossPrice": 8.5,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "G",
+    "hsCode": "150910"
+   },
+   {
+    "name": "Delivery service",
+    "quantity": 1,
+    "price": 75,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "S",
+    "serviceCode": "996511"
+   }
+  ]
+ },
+ "noDue": {
+  "number": "INV-2026-0452",
+  "uuid": "8f6a2c1e-4b7d-4e2a-9c11-2f1d3e4a5b60",
+  "issueDate": "2026-11-30",
+  "seller": {
+   "name": "Harbour Foods Trading LLC",
+   "trn": "100234567800003",
+   "tin": "1002345678",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-1234567",
+    "authority": "Dubai Department of Economy and Tourism"
+   },
+   "address": {
+    "street": "Warehouse 14, Al Quoz Industrial 3",
+    "city": "Dubai",
+    "emirate": "DXB",
+    "country": "AE"
+   },
+   "contact": {
+    "name": "Accounts",
+    "phone": "+971 4 000 0000",
+    "email": "accounts@harbourfoods.example"
+   }
+  },
+  "buyer": {
+   "name": "Fresh Mart Supermarket LLC",
+   "trn": "100987654300003",
+   "tin": "1009876543",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-7654321",
+    "authority": "Abu Dhabi Department of Economic Development"
+   },
+   "address": {
+    "street": "Shop 3, Al Wahda Mall",
+    "city": "Abu Dhabi",
+    "emirate": "AUH",
+    "country": "AE"
+   }
+  },
+  "payment": {
+   "means": "30",
+   "accountId": "AE070331234567890123456",
+   "accountName": "Harbour Foods Trading LLC",
+   "terms": "Payment within 14 days"
+  },
+  "lines": [
+   {
+    "name": "Basmati rice 5 kg",
+    "quantity": 40,
+    "unit": "H87",
+    "price": 18.5,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "G",
+    "hsCode": "100630"
+   },
+   {
+    "name": "Olive oil 500 ml",
+    "quantity": 24,
+    "price": 7.9,
+    "grossPrice": 8.5,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "G",
+    "hsCode": "150910"
+   },
+   {
+    "name": "Delivery service",
+    "quantity": 1,
+    "price": 75,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "S",
+    "serviceCode": "996511"
+   }
+  ]
+ },
+ "creditNoReason": {
+  "number": "INV-2026-0452",
+  "uuid": "8f6a2c1e-4b7d-4e2a-9c11-2f1d3e4a5b60",
+  "issueDate": "2026-11-30",
+  "dueDate": "2026-12-14",
+  "seller": {
+   "name": "Harbour Foods Trading LLC",
+   "trn": "100234567800003",
+   "tin": "1002345678",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-1234567",
+    "authority": "Dubai Department of Economy and Tourism"
+   },
+   "address": {
+    "street": "Warehouse 14, Al Quoz Industrial 3",
+    "city": "Dubai",
+    "emirate": "DXB",
+    "country": "AE"
+   },
+   "contact": {
+    "name": "Accounts",
+    "phone": "+971 4 000 0000",
+    "email": "accounts@harbourfoods.example"
+   }
+  },
+  "buyer": {
+   "name": "Fresh Mart Supermarket LLC",
+   "trn": "100987654300003",
+   "tin": "1009876543",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-7654321",
+    "authority": "Abu Dhabi Department of Economic Development"
+   },
+   "address": {
+    "street": "Shop 3, Al Wahda Mall",
+    "city": "Abu Dhabi",
+    "emirate": "AUH",
+    "country": "AE"
+   }
+  },
+  "payment": {
+   "means": "30",
+   "accountId": "AE070331234567890123456",
+   "accountName": "Harbour Foods Trading LLC",
+   "terms": "Payment within 14 days"
+  },
+  "lines": [
+   {
+    "name": "Basmati rice 5 kg",
+    "quantity": 40,
+    "unit": "H87",
+    "price": 18.5,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "G",
+    "hsCode": "100630"
+   },
+   {
+    "name": "Olive oil 500 ml",
+    "quantity": 24,
+    "price": 7.9,
+    "grossPrice": 8.5,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "G",
+    "hsCode": "150910"
+   },
+   {
+    "name": "Delivery service",
+    "quantity": 1,
+    "price": 75,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "S",
+    "serviceCode": "996511"
+   }
+  ],
+  "kind": "credit-note"
+ },
+ "badDate": {
+  "number": "INV-2026-0452",
+  "uuid": "8f6a2c1e-4b7d-4e2a-9c11-2f1d3e4a5b60",
+  "issueDate": "2026-13-45",
+  "dueDate": "2026-12-14",
+  "seller": {
+   "name": "Harbour Foods Trading LLC",
+   "trn": "100234567800003",
+   "tin": "1002345678",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-1234567",
+    "authority": "Dubai Department of Economy and Tourism"
+   },
+   "address": {
+    "street": "Warehouse 14, Al Quoz Industrial 3",
+    "city": "Dubai",
+    "emirate": "DXB",
+    "country": "AE"
+   },
+   "contact": {
+    "name": "Accounts",
+    "phone": "+971 4 000 0000",
+    "email": "accounts@harbourfoods.example"
+   }
+  },
+  "buyer": {
+   "name": "Fresh Mart Supermarket LLC",
+   "trn": "100987654300003",
+   "tin": "1009876543",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-7654321",
+    "authority": "Abu Dhabi Department of Economic Development"
+   },
+   "address": {
+    "street": "Shop 3, Al Wahda Mall",
+    "city": "Abu Dhabi",
+    "emirate": "AUH",
+    "country": "AE"
+   }
+  },
+  "payment": {
+   "means": "30",
+   "accountId": "AE070331234567890123456",
+   "accountName": "Harbour Foods Trading LLC",
+   "terms": "Payment within 14 days"
+  },
+  "lines": [
+   {
+    "name": "Basmati rice 5 kg",
+    "quantity": 40,
+    "unit": "H87",
+    "price": 18.5,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "G",
+    "hsCode": "100630"
+   },
+   {
+    "name": "Olive oil 500 ml",
+    "quantity": 24,
+    "price": 7.9,
+    "grossPrice": 8.5,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "G",
+    "hsCode": "150910"
+   },
+   {
+    "name": "Delivery service",
+    "quantity": 1,
+    "price": 75,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "S",
+    "serviceCode": "996511"
+   }
+  ]
+ },
+ "rcNoGtin": {
+  "number": "INV-2026-0452",
+  "uuid": "8f6a2c1e-4b7d-4e2a-9c11-2f1d3e4a5b60",
+  "issueDate": "2026-11-30",
+  "dueDate": "2026-12-14",
+  "seller": {
+   "name": "Harbour Foods Trading LLC",
+   "trn": "100234567800003",
+   "tin": "1002345678",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-1234567",
+    "authority": "Dubai Department of Economy and Tourism"
+   },
+   "address": {
+    "street": "Warehouse 14, Al Quoz Industrial 3",
+    "city": "Dubai",
+    "emirate": "DXB",
+    "country": "AE"
+   },
+   "contact": {
+    "name": "Accounts",
+    "phone": "+971 4 000 0000",
+    "email": "accounts@harbourfoods.example"
+   }
+  },
+  "buyer": {
+   "name": "Fresh Mart Supermarket LLC",
+   "trn": "100987654300003",
+   "tin": "1009876543",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-7654321",
+    "authority": "Abu Dhabi Department of Economic Development"
+   },
+   "address": {
+    "street": "Shop 3, Al Wahda Mall",
+    "city": "Abu Dhabi",
+    "emirate": "AUH",
+    "country": "AE"
+   }
+  },
+  "payment": {
+   "means": "30",
+   "accountId": "AE070331234567890123456",
+   "accountName": "Harbour Foods Trading LLC",
+   "terms": "Payment within 14 days"
+  },
+  "lines": [
+   {
+    "name": "Basmati rice 5 kg",
+    "quantity": 40,
+    "unit": "H87",
+    "price": 18.5,
+    "vat": {
+     "category": "AE",
+     "rate": 5
+    },
+    "itemType": "G",
+    "hsCode": "100630"
+   },
+   {
+    "name": "Olive oil 500 ml",
+    "quantity": 24,
+    "price": 7.9,
+    "grossPrice": 8.5,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "G",
+    "hsCode": "150910"
+   },
+   {
+    "name": "Delivery service",
+    "quantity": 1,
+    "price": 75,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "S",
+    "serviceCode": "996511"
+   }
+  ]
+ },
+ "noPayment": {
+  "number": "INV-2026-0452",
+  "uuid": "8f6a2c1e-4b7d-4e2a-9c11-2f1d3e4a5b60",
+  "issueDate": "2026-11-30",
+  "dueDate": "2026-12-14",
+  "seller": {
+   "name": "Harbour Foods Trading LLC",
+   "trn": "100234567800003",
+   "tin": "1002345678",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-1234567",
+    "authority": "Dubai Department of Economy and Tourism"
+   },
+   "address": {
+    "street": "Warehouse 14, Al Quoz Industrial 3",
+    "city": "Dubai",
+    "emirate": "DXB",
+    "country": "AE"
+   },
+   "contact": {
+    "name": "Accounts",
+    "phone": "+971 4 000 0000",
+    "email": "accounts@harbourfoods.example"
+   }
+  },
+  "buyer": {
+   "name": "Fresh Mart Supermarket LLC",
+   "trn": "100987654300003",
+   "tin": "1009876543",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-7654321",
+    "authority": "Abu Dhabi Department of Economic Development"
+   },
+   "address": {
+    "street": "Shop 3, Al Wahda Mall",
+    "city": "Abu Dhabi",
+    "emirate": "AUH",
+    "country": "AE"
+   }
+  },
+  "lines": [
+   {
+    "name": "Basmati rice 5 kg",
+    "quantity": 40,
+    "unit": "H87",
+    "price": 18.5,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "G",
+    "hsCode": "100630"
+   },
+   {
+    "name": "Olive oil 500 ml",
+    "quantity": 24,
+    "price": 7.9,
+    "grossPrice": 8.5,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "G",
+    "hsCode": "150910"
+   },
+   {
+    "name": "Delivery service",
+    "quantity": 1,
+    "price": 75,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "S",
+    "serviceCode": "996511"
+   }
+  ]
+ },
+ "passport": {
+  "number": "INV-2026-0452",
+  "uuid": "8f6a2c1e-4b7d-4e2a-9c11-2f1d3e4a5b60",
+  "issueDate": "2026-11-30",
+  "dueDate": "2026-12-14",
+  "seller": {
+   "name": "Harbour Foods Trading LLC",
+   "trn": "100234567800003",
+   "tin": "1002345678",
+   "legalId": {
+    "type": "TL",
+    "id": "CN-1234567",
+    "authority": "Dubai Department of Economy and Tourism"
+   },
+   "address": {
+    "street": "Warehouse 14, Al Quoz Industrial 3",
+    "city": "Dubai",
+    "emirate": "DXB",
+    "country": "AE"
+   },
+   "contact": {
+    "name": "Accounts",
+    "phone": "+971 4 000 0000",
+    "email": "accounts@harbourfoods.example"
+   }
+  },
+  "buyer": {
+   "name": "Fresh Mart Supermarket LLC",
+   "trn": "100987654300003",
+   "tin": "1009876543",
+   "legalId": {
+    "type": "PAS",
+    "id": "X1"
+   },
+   "address": {
+    "street": "Shop 3, Al Wahda Mall",
+    "city": "Abu Dhabi",
+    "emirate": "AUH",
+    "country": "AE"
+   }
+  },
+  "payment": {
+   "means": "30",
+   "accountId": "AE070331234567890123456",
+   "accountName": "Harbour Foods Trading LLC",
+   "terms": "Payment within 14 days"
+  },
+  "lines": [
+   {
+    "name": "Basmati rice 5 kg",
+    "quantity": 40,
+    "unit": "H87",
+    "price": 18.5,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "G",
+    "hsCode": "100630"
+   },
+   {
+    "name": "Olive oil 500 ml",
+    "quantity": 24,
+    "price": 7.9,
+    "grossPrice": 8.5,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "G",
+    "hsCode": "150910"
+   },
+   {
+    "name": "Delivery service",
+    "quantity": 1,
+    "price": 75,
+    "vat": {
+     "category": "S"
+    },
+    "itemType": "S",
+    "serviceCode": "996511"
+   }
+  ]
+ }
+}

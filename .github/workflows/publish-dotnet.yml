@@ -1,0 +1,25 @@
+# Publishes Fajfield.EInvoice to nuget.org with Trusted Publishing when you push a tag like dotnet-v0.1.0.
+# One-time setup on nuget.org: avatar → Trusted Publishing → Create policy:
+#   repository owner Fajfield · repository fajfield-einvoice · workflow file publish-dotnet.yml
+# and a repository variable NUGET_USER with your nuget.org username (Settings → Secrets and variables → Actions → Variables).
+name: Publish .NET SDK
+on:
+  push:
+    tags: ['dotnet-v*']
+  workflow_dispatch:
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: 8.0.x }
+      - run: dotnet run --project dotnet/tests/Fajfield.EInvoice.Tests -c Release
+      - run: dotnet pack dotnet/src/Fajfield.EInvoice -c Release -o out
+      - id: login
+        uses: NuGet/login@v1
+        with: { user: '${{ vars.NUGET_USER }}' }
+      - run: dotnet nuget push "out/*.nupkg" --api-key "${{ steps.login.outputs.NUGET_API_KEY }}" --source https://api.nuget.org/v3/index.json --skip-duplicate

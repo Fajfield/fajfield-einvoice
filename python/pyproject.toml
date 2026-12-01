@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fajfield-einvoice"
+version = "0.1.0"
+description = "Build, check and read UAE e-invoices (Peppol PINT AE). Clear errors, logging and debug helpers. No dependencies."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+authors = [{ name = "Fajfield" }]
+keywords = ["e-invoicing", "einvoice", "uae", "peppol", "pint-ae", "ubl", "vat", "fta"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Topic :: Office/Business :: Financial :: Accounting"]
+
+[project.urls]
+Homepage = "https://fajfield.com/e-invoicing/"
+Documentation = "https://fajfield.com/developers/e-invoicing/"
+Source = "https://github.com/fajfield/fajfield-einvoice"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fajfield_einvoice"]

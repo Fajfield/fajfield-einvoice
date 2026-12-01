@@ -1,0 +1,67 @@
+# Tests every SDK, checks their output against the official PINT AE rules, and checks that all four SDKs
+# give exactly the same results (XML byte for byte, the same issues and messages, the same parsed invoices).
+name: Test
+on: [push, pull_request]
+jobs:
+  js:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install saxonche lxml
+      - run: sh tools/fetch-rules.sh
+      - working-directory: js
+        run: npm install && npm test && npm run test:official
+
+  python:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix: { python: ['3.8', '3.12'] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '${{ matrix.python }}' }
+      - working-directory: python
+        run: PYTHONPATH=src python -m unittest discover -s tests -v
+
+  dotnet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: 8.0.x }
+      - run: dotnet build dotnet/src/Fajfield.EInvoice -c Release   # both targets: netstandard2.0 and net8.0
+      - run: dotnet run --project dotnet/tests/Fajfield.EInvoice.Tests -c Release
+
+  dart:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: cd js && npm install && npm run build && node test/write-fixtures.js   # reference XML for the byte-for-byte test
+      - working-directory: dart
+        run: dart pub get && dart analyze --fatal-warnings && dart test
+
+  parity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: 8.0.x }
+      - uses: dart-lang/setup-dart@v1
+      - run: pip install saxonche lxml && sh tools/fetch-rules.sh
+      - run: cd js && npm install && npm run build
+      - run: node tools/parity/js_dump.mjs js.json
+      - run: python tools/parity/py_dump.py python.json
+      - run: dotnet run --project dotnet/tests/Fajfield.EInvoice.Tests -c Release -- dump "$PWD/dotnet.json" "$PWD/spec/broken.json"
+      - run: cd dart && dart pub get && dart run tool/parity_dump.dart ../dart.json ../spec/broken.json
+      - run: python tools/parity/compare.py js.json python.json dotnet.json dart.json
